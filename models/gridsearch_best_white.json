@@ -1,0 +1,8 @@
+{
+  "note": "quick_train used fixed params",
+  "metrics": {
+    "accuracy": 0.8348045397225725,
+    "f1": 0.48221343873517786,
+    "balanced_accuracy": 0.6633516695618606
+  }
+}
